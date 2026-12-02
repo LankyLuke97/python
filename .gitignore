@@ -1,3 +1,5 @@
+__pycache__/
+
 dsa.txt
-fluent_python.pdf
+*.pdf
 leetcode.csv
